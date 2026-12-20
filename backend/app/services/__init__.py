@@ -1,0 +1,1 @@
+"""Spotzy application package."""

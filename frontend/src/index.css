@@ -1,0 +1,156 @@
+:root {
+  font-family: 'Manrope Variable', system-ui, sans-serif;
+  color: #142d29;
+  font-synthesis: none;
+  -webkit-font-smoothing: antialiased;
+  --green: #007756;
+  --muted: #60716e;
+  --border: #d6dfdc;
+  --pine: #093e34;
+  --tint: #e7f7ef;
+}
+* { box-sizing: border-box }
+body, h1, h2, h3, p, dl, dd { margin: 0 }
+body { min-width: 300px; font-size: 15px; font-weight: 500 }
+h1, h2, h3 { line-height: 1.22; font-weight: 800; letter-spacing: -.046em }
+h1 { font-size: clamp(32px, 3vw, 40px) }
+h2 { font-size: 21px; letter-spacing: -.03em }
+h3 { margin-bottom: 17px; font-size: 17px; letter-spacing: -.02em }
+p { color: var(--muted); line-height: 1.6 }
+a, button { color: var(--green); cursor: pointer; text-decoration: none; font-weight: 750 }
+a:hover, button:hover { color: var(--pine) }
+button, input { font: inherit; padding: 0; background: none; border: 0 }
+button { font-weight: 750 }
+button:disabled { opacity: .65; cursor: wait }
+a:focus-visible, button:focus-visible { outline: 3px solid #52b996; outline-offset: 4px; border-radius: 6px }
+svg { flex-shrink: 0 }
+.lucide { stroke-width: 1.8 }
+.brand, .button, .icon-button, .back, .inline-link, .sign-out, nav a, .panel h2, dd, .loading {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 9px;
+}
+.brand, .brand:hover { color: #103b31; font-weight: 800; font-size: 29px; line-height: 1; letter-spacing: -.06em }
+.brand img { width: 33px; height: 38px }
+.access { display: grid; grid-template-columns: 51% 49%; min-height: 100svh }
+.entry { display: flex; flex-direction: column; padding: clamp(30px, 3.5vw, 60px) clamp(30px, 5vw, 90px); align-items: flex-start }
+.entry-inner { width: min(100%, 410px); margin: auto; padding: 38px 0 68px }
+.title { margin-bottom: 30px }
+.title p { margin-top: 9px; font-size: 16px }
+.poster { position: relative; overflow: hidden; background: #064639; margin: 18px 18px 18px 0; border-radius: 26px; color: white }
+.parking-art {
+  position: absolute; inset: 0;
+  background: linear-gradient(180deg, transparent 46%, rgba(3, 49, 42, .12) 60%, rgba(3, 46, 39, .95) 89%),
+    url('./parking.svg') 50% 39% / cover;
+}
+.caption { position: absolute; bottom: 9.5%; inset-inline: 20px; text-align: center; font-size: clamp(14px, 1.2vw, 18px); color: #d6e9e1 }
+.caption p { color: white; font-size: clamp(28px, 3vw, 50px); letter-spacing: -.05em; font-weight: 800; line-height: 1.25; margin-bottom: 12px }
+.caption span { color: #8ff3be }
+.button {
+  border-radius: 11px;
+  width: 100%;
+  min-height: 51px;
+  padding: 12px 16px;
+  text-align: center;
+  line-height: 1.35;
+  transition: background-color .16s, border-color .16s, box-shadow .16s;
+  gap: 11px;
+}
+.button.primary { background: var(--green); color: white; box-shadow: 0 3px 6px #06483612 }
+.button.primary:hover { background: #056347; box-shadow: 0 5px 10px #0648361a }
+.button.secondary { border: 1px solid var(--border); color: #1b302e; box-shadow: 0 2px 3px #062f2310; font-weight: 700 }
+.button.secondary:hover { border-color: #99b2a9; background: #f8fbfa }
+.divider { display: flex; align-items: center; gap: 17px; margin: 23px 0; font-size: 14px; color: #768480 }
+.divider::before, .divider::after { content: ''; height: 1px; background: #e1e8e5; flex: 1 }
+form, .field { display: grid; min-width: 0 }
+form { gap: 21px }
+.field { gap: 8px; grid-template-columns: minmax(0, 1fr) }
+.field-top { display: flex; align-items: center; justify-content: space-between; gap: 6px; font-size: 14px; font-weight: 700 }
+.field-top a { font-size: 13px }
+.control { display: flex; align-items: center; min-height: 50px; border: 1px solid var(--border); color: #778985; border-radius: 11px; padding: 0 14px; gap: 11px; box-shadow: 0 2px 2px #0a413005 }
+.control:focus-within { color: var(--green); border-color: var(--green); box-shadow: 0 0 0 3px #00775615 }
+input { outline: none; flex: 1; width: 100%; min-width: 0; font-size: 14px; height: 48px; color: #112d26 }
+input::placeholder { color: #81908c; opacity: 1 }
+.icon-button { color: var(--muted); width: 36px; flex-shrink: 0; height: 38px; margin-right: -8px }
+form .button { margin-top: 5px }
+.switch { text-align: center; margin-top: 27px; font-size: 14px }
+.switch a { margin-left: 3px }
+.switch a:hover, .field-top a:hover, .back:hover, .inline-link:hover, .text-action:hover { text-decoration: underline }
+.registration .title { margin-bottom: 20px }
+.registration .divider { margin: 16px 0 }
+.registration form { gap: 14px }
+.pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px }
+.entry-inner:has(.registration) { padding-block: 26px }
+.back, .text-action { margin: 23px auto 0; display: flex; width: fit-content; font-size: 14px }
+.success-icon, .avatar { display: grid; place-items: center; width: 52px; height: 52px; color: var(--green); background: var(--tint); border-radius: 50%; margin-bottom: 20px }
+.notice { padding: 12px 15px; border-radius: 10px; background: var(--tint); color: #095a42; font-size: 14px; margin-bottom: 18px; overflow-wrap: anywhere }
+.notice.error { color: #9a3023; background: #fef0ed }
+form .notice { margin: 0 }
+.loading { display: flex; min-height: 200px; margin: auto; color: var(--green) }
+.spin { animation: spin .9s linear infinite }
+@keyframes spin { to { transform: rotate(360deg) } }
+@media (prefers-reduced-motion: reduce) { .spin { animation: none } }
+
+.workspace { background: #f5f8f7; min-height: 100svh; overflow-wrap: anywhere }
+.topbar { background: white; border-bottom: 1px solid #e1eae7 }
+.topbar > div, .workspace-body { width: min(1060px, 90%); margin: auto }
+.topbar > div, nav, .identity { display: flex; align-items: center; gap: 16px }
+.topbar > div { min-height: 86px; justify-content: space-between }
+nav a, .sign-out { font-size: 14px; color: var(--muted); font-weight: 700; padding: 11px 16px; border-radius: 10px }
+nav a.active, nav a:hover { background: var(--tint); color: var(--green) }
+.sign-out { padding: 11px 0 }
+.sign-out:hover { color: #9a3023 }
+.workspace-body { padding: clamp(24px, 5vw, 65px) 0 }
+.workspace-body > h1 { margin-bottom: 26px }
+.welcome { position: relative; overflow: hidden; padding: 48px 40% 48px 35px; background: #064e42; color: white; border-radius: 20px; margin-bottom: 24px }
+.welcome::after { content: ''; position: absolute; right: 0; inset-block: 0; width: 45%; background: linear-gradient(90deg, #064e42, transparent 45%), url('./parking.svg') center 34% / cover }
+.eyebrow { color: var(--green); font-size: 13px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; margin-bottom: 5px }
+.welcome .eyebrow { color: #9cebc8 }
+.panels, .stats, .stack { display: grid; gap: 24px; align-items: start }
+.panels { grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr) }
+.panel { padding: clamp(21px, 3vw, 34px); border-radius: 18px; background: white; border: 1px solid #e2eae7; box-shadow: 0 2px 5px #002c2104 }
+.panel h2 { justify-content: flex-start }
+.panel p { margin: 9px 0; font-size: 14px }
+.identity p { margin: 4px 0 0 }
+.avatar { margin: 0; font-size: 22px; font-weight: 800; flex: none }
+dl { margin: 20px 0 0 }
+dl > div { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; font-size: 14px; padding: 16px 0; border-top: 1px solid #e9efed }
+dt { color: var(--muted) }
+dd { font-weight: 750 }
+dd svg, .panel h2 svg, .stats svg { color: var(--green) }
+.panel form { gap: 15px }
+.panel h3, .inline-link { margin-top: 22px }
+.link-google { margin-top: 28px; border-top: 1px solid #e9efed }
+.link-google p { margin-bottom: 16px }
+.stats { grid-template-columns: repeat(3, 1fr) }
+.stats h2 { display: block; color: var(--muted); font-size: 16px; margin: 18px 0 6px }
+.stats strong { font-size: 36px }
+@media (max-width: 850px) {
+  .access { display: block }
+  .poster { display: none }
+  .entry { min-height: 100svh; padding: 32px max(24px, calc((100vw - 450px) / 2)) }
+  .entry-inner { width: 100%; padding: 44px 0 76px }
+  .panels { grid-template-columns: minmax(0, 1fr) }
+  .topbar > div { flex-wrap: wrap; padding: 14px 0 }
+  nav { order: 3; width: 100%; gap: 5px }
+  nav a { flex: 1 }
+  input { font-size: 16px }
+}
+@media (max-width: 620px) {
+  .stats { grid-template-columns: 1fr }
+  .brand { font-size: 26px }
+  .brand img { width: 30px; height: 34px }
+  .welcome { padding: 26px 32% 26px 22px }
+  .welcome::after { width: 32% }
+  .welcome h1 { font-size: 26px }
+  .pair { grid-template-columns: 1fr }
+  .entry-inner:has(.registration) { padding-top: 35px }
+  .title p { font-size: 15px }
+  .entry { padding-inline: 22px }
+}
+@media (max-height: 720px) and (min-width: 851px) {
+  .entry { padding-block: 22px }
+  .entry-inner { padding-block: 22px }
+  .caption { bottom: 6% }
+}

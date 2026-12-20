@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 720 840">
+  <defs>
+    <linearGradient id="asphalt" x1="0" y1="0" x2=".9" y2="1">
+      <stop stop-color="#188271"/><stop offset=".55" stop-color="#06594f"/><stop offset="1" stop-color="#033d37"/>
+    </linearGradient>
+    <linearGradient id="paint">
+      <stop stop-color="#304853" stop-opacity=".46"/><stop offset=".035" stop-color="white" stop-opacity=".65"/>
+      <stop offset=".13" stop-color="white" stop-opacity=".08"/><stop offset=".46" stop-color="white" stop-opacity=".3"/>
+      <stop offset=".79" stop-color="#718891" stop-opacity=".03"/><stop offset=".92" stop-color="#223544" stop-opacity=".28"/>
+      <stop offset=".98" stop-color="#152d37" stop-opacity=".65"/><stop offset="1" stop-color="#ddd" stop-opacity=".34"/>
+    </linearGradient>
+    <linearGradient id="glass" x2="1" y2=".5">
+      <stop stop-color="#112931"/><stop offset=".35" stop-color="#213944"/><stop offset=".36" stop-color="#33505b"/>
+      <stop offset=".69" stop-color="#1e333d"/><stop offset=".7" stop-color="#112930"/><stop offset="1" stop-color="#091e24"/>
+    </linearGradient>
+    <linearGradient id="bay" x2=".2" y2="1">
+      <stop stop-color="#7df8bc" stop-opacity=".67"/><stop offset="1" stop-color="#47e0a7" stop-opacity=".24"/>
+    </linearGradient>
+    <linearGradient id="pin" x2=".6" y2=".95">
+      <stop stop-color="#ffef95"/><stop offset=".5" stop-color="#ffda53"/><stop offset="1" stop-color="#ffb72b"/>
+    </linearGradient>
+    <filter id="soft" x="-.6" y="-.6" width="2.3" height="2.6"><feGaussianBlur stdDeviation="7"/></filter>
+    <filter id="glow" x="-.5" y="-.5" width="2" height="2"><feGaussianBlur stdDeviation="14"/></filter>
+    <pattern id="stripes" width="26" height="26" patternUnits="userSpaceOnUse">
+      <path d="M0 26 26 0" stroke="#a0ddcc" stroke-width="4" opacity=".28"/>
+    </pattern>
+    <g id="car">
+      <rect x="-45" y="-99" width="104" height="223" rx="28" fill="#002525" opacity=".65" filter="url(#soft)"/>
+      <rect x="-52" y="-109" width="104" height="218" rx="25" fill="#04282c" opacity=".77"/>
+      <path id="body" d="M-49-86Q-49-106-30-108Q0-112 30-108Q49-106 49-86L52 78Q51 100 35 105Q0 113-35 105Q-51 100-52 78Z" fill="currentColor"/>
+      <path d="M-49-86Q-49-106-30-108Q0-112 30-108Q49-106 49-86L52 78Q51 100 35 105Q0 113-35 105Q-51 100-52 78Z" fill="url(#paint)"/>
+      <path d="M-35-105Q0-109 35-105M-46-77Q0-94 46-77" stroke="white" stroke-opacity=".6" stroke-width="2" fill="none"/>
+      <path d="M-44-93Q-36-101-19-100L-24-105Q-42-104-44-93M44-93Q36-101 19-100L24-105Q42-104 44-93" fill="#ef6145"/>
+      <path d="M-42-73Q0-85 42-73L35-44Q0-54-35-44Z" fill="url(#glass)" stroke="#17383c" stroke-width="2"/>
+      <path d="M-40-68-37-55M40-68 37-55" stroke="#769699" stroke-width="2"/>
+      <path d="M-44 61Q0 76 44 61L34 25Q0 32-34 25Z" fill="url(#glass)" stroke="#0e242a" stroke-width="2"/>
+      <path d="M-41 58Q-12 67 8 65L-6 62Q-29 61-41 55Z" fill="#81a3b3" opacity=".65"/>
+      <path d="M-45-61-37-39V23L-46 51ZM45-61 37-39V23L46 51Z" fill="#142c34"/>
+      <path d="M-47-12H-36M47-12H36" stroke="#607278" stroke-width="3"/>
+      <rect x="-34" y="-44" width="68" height="68" rx="10" fill="currentColor"/>
+      <rect x="-34" y="-44" width="68" height="68" rx="10" fill="url(#paint)" opacity=".5"/>
+      <path d="M-30-39V18M30-39V18M-41 69-32 94M41 69 32 94" stroke="#42565f" opacity=".3" stroke-width="1.8"/>
+      <path d="M-44 86Q-42 100-22 99L-25 94ZM44 86Q42 100 22 99L25 94Z" stroke="#a8b4b7" fill="#fffce5"/>
+      <path d="M-19 99Q0 102 19 99L14 105H-14Z" fill="#17303a"/>
+      <path d="M-48 51Q-68 42-58 39L-48 42ZM48 51Q68 42 58 39L48 42Z" fill="currentColor" stroke="#31474d" stroke-opacity=".6"/>
+    </g>
+    <g id="spaces" fill="none" stroke="#b6e4d8" stroke-width="5" opacity=".57">
+      <path d="M-720-132H720M-594-132V134M-424-132V134M-254-132V134M-84-132V134M84-132V134M254-132V134M424-132V134M594-132V134"/>
+    </g>
+  </defs>
+  <path fill="url(#asphalt)" d="M0 0H720V840H0Z"/>
+  <g transform="translate(360 348) rotate(-26)">
+    <use xlink:href="#spaces"/>
+    <path d="M-720-156H720" stroke="#002f30" stroke-width="37" opacity=".37"/>
+    <path d="M-720-172H720" stroke="#b3e5d5" opacity=".32" stroke-width="5"/>
+    <path d="M-720-174H720V-212H-720Z" fill="url(#stripes)"/>
+    <use xlink:href="#spaces" transform="translate(0 -346) scale(1 -1)" opacity=".45"/>
+    <use xlink:href="#car" color="#5fa6a2" transform="translate(0 -355) rotate(180)"/>
+    <use xlink:href="#car" color="#d9e7e4" transform="translate(-340 -350)"/>
+    <use xlink:href="#car" color="#212f3d" transform="translate(170 -346)"/>
+    <use xlink:href="#car" color="#2c4e59" transform="translate(-340 0) rotate(180)"/>
+    <use xlink:href="#car" color="#f0f5ef" transform="translate(-170 0)"/>
+    <use xlink:href="#car" color="#8bafb4" transform="translate(170 -4) rotate(180)"/>
+    <use xlink:href="#car" color="#eef7f3" transform="translate(510 0)"/>
+    <rect x="-81" y="-129" width="162" height="258" rx="10" fill="#68ffbe" opacity=".3" filter="url(#glow)"/>
+    <rect x="-81" y="-129" width="162" height="258" rx="9" fill="url(#bay)" stroke="#a0ffce" stroke-width="5"/>
+    <rect x="-69" y="-117" width="138" height="234" rx="5" fill="none" stroke="#d6ffe5" stroke-opacity=".5" stroke-width="2" stroke-dasharray="9 7"/>
+    <path d="M-52-108H52" stroke="#125647" stroke-width="10" opacity=".65"/>
+    <path d="M-52-112H52" stroke="#ddf9e2" stroke-width="7" stroke-dasharray="20 8"/>
+    <path d="M730 229H103Q0 229 0 127V21" fill="none" stroke="#ffdf72" stroke-width="5" stroke-linecap="round" stroke-dasharray="11 14"/>
+    <path d="M-290 221H-208V202L-155 229-208 256V237H-290Z" fill="#bce8db" opacity=".52"/>
+    <use xlink:href="#spaces" transform="translate(0 466) scale(1 -1)" opacity=".6"/>
+    <use xlink:href="#car" color="#4c9193" transform="translate(-340 465) rotate(180)"/>
+    <use xlink:href="#car" color="#eef7f3" transform="translate(-170 462)"/>
+    <use xlink:href="#car" color="#273d4e" transform="translate(170 462) rotate(180)"/>
+  </g>
+  <g transform="translate(360 348)">
+    <ellipse cy="3" rx="35" ry="11" fill="#03382b" opacity=".65" filter="url(#soft)"/>
+    <ellipse rx="25" ry="8" stroke="#ffeb94" stroke-width="3" fill="#ffdd63" fill-opacity=".35"/>
+    <path id="marker" d="M-6-10C-24-34-66-72-66-108a66 66 0 1 1 132 0c0 36-42 74-60 98Q0-3-6-10Z"/>
+    <use xlink:href="#marker" transform="translate(6 8)" fill="#002419" opacity=".4" filter="url(#soft)"/>
+    <use xlink:href="#marker" fill="#e59317" transform="translate(0 3)"/>
+    <use xlink:href="#marker" fill="url(#pin)" stroke="#ffe787" stroke-width="2"/>
+    <path d="M-16-80V-136H5A18 18 0 0 1 5-100H-16" stroke="#074d40" stroke-width="13" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+</svg>
